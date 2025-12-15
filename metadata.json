@@ -1,0 +1,7 @@
+{
+  "name": "WordCraft",
+  "description": "Klasik Word deneyiminin yapay zeka ile güçlendirilmiş hali. Yazın, düzenleyin, üretin.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
